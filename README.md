@@ -315,5 +315,5 @@ The core project idea and its inspiration are original to the project author. Ch
 - **GitHub:** [Spectra ML v2](https://github.com/bhattdha713/Spectra-ML-v2)
 - **Notebook:** [Spectra ML v2 Jupyter Notebook](https://drive.google.com/file/d/1M3YMe4WKXlD8cszug6jGbUvHJmmOPIIY/view?usp=drive_link)
 - **ORCID ID:** [Dhairya Bhatt 0009-0001-2409-5943](https://orcid.org/0009-0001-2409-5943)
-- **LinkedIn:** [Dhairya Bhatt](www.linkedin.com/in/dhairya-bhatt-12905822a)
+- **LinkedIn:** [Dhairya Bhatt](https://www.linkedin.com/in/dhairya-bhatt-12905822a/)
 - **Contributors:** Dhairya Bhatt, Avani Doshi, Mishti Tekwani
