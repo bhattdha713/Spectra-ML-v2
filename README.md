@@ -1,6 +1,6 @@
 # Spectra ML v2.0
 
-[![Architecture diagram of bhattdha713/spectra-ml-v2](https://gitdiagram.com/bhattdha713/spectra-ml-v2/diagram.png)](https://gitdiagram.com/bhattdha713/spectra-ml-v2?utm_source=readme&utm_medium=picture)
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/bhattdha713/spectra-ml-v2?utm_source=readme&utm_medium=badge)
 
 **Spectra ML** is a computational tool for estimating molecular UV–Visible absorption maxima (λ max (maximum absorption wavelength)) and generating modelled spectra under selected solvent and experimental-condition inputs. The implementation combines cheminformatics, machine-learning predictors, analogue retrieval, empirical spectral rules, optional quantum-chemical calculations, condition-dependent corrections, uncertainty-related scoring, and visualization in a Google Colab notebook.
 
