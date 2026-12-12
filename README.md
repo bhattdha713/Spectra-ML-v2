@@ -2,10 +2,7 @@
 
 <img width="9320" height="3136" alt="bhattdha713-Spectra-ML-v2-diagram" src="https://github.com/user-attachments/assets/9595901e-7c31-49f9-b7b3-c763f2ec6f33" />
 
-
 **Spectra ML** is a computational tool for estimating molecular UV–Visible absorption maxima (λ max (maximum absorption wavelength)) and generating modelled spectra under selected solvent and experimental-condition inputs. The implementation combines cheminformatics, machine-learning predictors, analogue retrieval, empirical spectral rules, optional quantum-chemical calculations, condition-dependent corrections, uncertainty-related scoring, and visualization in a Google Colab notebook.
-
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/bhattdha713/spectra-ml-v2?utm_source=readme&utm_medium=badge)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23817693.svg)](https://doi.org/10.5281/zenodo.23817693)
 
@@ -23,6 +20,8 @@ Spectra ML accepts molecular structures in SDF format and user-selected conditio
 The v2 workflow extends the integrated prediction approach with an adaptive reaction engine, a reaction-feasibility learner, an updated meta-combination of base predictors, and additional interaction and explainability outputs. Optional quantum-chemical calculations and iterative refinement can be selected during execution.
 
 The software is intended for computational investigation, method development, and hypothesis generation in molecular spectroscopy. Quantitative performance should be reported with the exact software/data version, evaluation protocol, sample count, and reference-data provenance. Predictions and modelled spectra should be interpreted alongside experimental evidence where scientific conclusions depend on specific compounds or conditions.
+
+<img width="9372" height="6972" alt="Spectra_ML_v2_Cell_Workflow_Schematic" src="https://github.com/user-attachments/assets/a7d2e37c-75d4-4de6-b166-5aa795a1a257" />
 
 ## Key capabilities
 
