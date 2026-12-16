@@ -1,0 +1,428 @@
+✅ Global random seed set to 42
+============================================================
+SPECTRA ML v2.0 UV‑Vis Prediction tool
+AI results can be used for research / educational purposes only. Not for medical or regulatory use.
+Results may be inaccurate for molecules outside the training domain. Use with caution.
+Use the tool ethically and responsibly. Do not use for illegal or harmful purposes. Do not attempt to reverse-engineer or misuse the code.
+============================================================
+
+📂 Model source:
+  1) Load shared model from central Drive
+  2) Load from your personal Google Drive
+  3) Start fresh (no pre‑trained model)
+Enter choice (1/2/3): 2
+
+📂 Loading from Google Drive...
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+✅ ReactionEngine loaded (50 rules).
+✅ ReactionFeasibilityML loaded
+✅ ReactionLearner history restored: 33 real samples
+✅ ReactionLearner attached (33 real samples)
+✅ Scaler loaded
+✅ Loaded 915 feedback records from feedback_db.pkl
+🔒 Frozen TEST molecules: 85
+✅ Restored persisted split: 723 train, 89 validation, 103 test
+✅ Loaded 888 error records from error_history.pkl
+✅ Loaded metrics log with 910 entries
+✅ Loaded solvent offsets from metadata.json
+✅ Model loaded (old architecture adapted to new UVVisNN)
+✅ Learned-artifact provenance verified: Artifact provenance verified
+✅ Residual corrector loaded
+✅ Solvent learner loaded
+✅ Ensemble loaded
+✅ Outlier detector loaded
+✅ Deep SVDD loaded
+✅ Chemistry Memory loaded
+✅ MetaCombiner loaded
+✅ Conformational corrector loaded
+✅ Hückel predictor loaded
+✅ NGBoost loaded
+✅ NGBoost successfully retrieved from Drive.
+✅ Kamlet–Taft model loaded
+✅ e3nn loaded
+✅ Applicability Domain model loaded
+✅ Similarity Index rebuilt from TRAIN data only: 587 molecules
+✅ Chromophore SMARTS dictionary loaded (1338 entries)
+✅ Empirical corrector loaded
+✅ MetalCorrector loaded
+✅ DR‑CNN model loaded
+
+📋 Available Solvents (enter the ID code):
+  01. water
+  02. ethanol
+  03. methanol
+  04. acetonitrile
+  05. dmso
+  06. acetone
+  07. chloroform
+  08. dichloromethane
+  09. toluene
+  10. hexane
+  11. diethyl_ether
+  12. ethyl_acetate
+  13. isopropanol
+  14. butanol
+  15. pentane
+  16. cyclohexane
+  17. benzene
+  18. thf
+  19. dioxane
+  20. pyridine
+  21. formamide
+  22. nitromethane
+  23. dmf
+  24. mek
+  25. n_propanol
+  26. tert_butanol
+  27. dma
+  28. nmp
+  29. dichloroethane
+  30. carbon_tetrachloride
+  31. anisole
+  32. phenol
+  33. water_0.1M_HCl
+  34. water_1.0M_HCl
+  35. water_0.01M_HCl
+  36. water_0.1M_HNO3
+  37. water_0.1M_H2SO4
+  38. water_0.01M_H2SO4
+  39. water_0.1M_acetic
+  40. water_0.1M_NaOH
+  41. water_0.01M_NaOH
+  42. water_1.0M_NaOH
+  43. water_0.1M_KOH
+  44. water_0.1M_NaHCO3
+  45. water_0.1M_Na2CO3
+  46. ammonium_chloride_0.1M
+  47. ammonium_chloride_1.0M
+  48. ammonium_hydroxide_0.1M
+  49. ammonium_hydroxide_1.0M
+  50. ammonium_acetate_0.1M
+  51. ammonium_carbonate_0.1M
+  52. phosphate_pH_7
+  53. phosphate_pH_8
+  54. phosphate_pH_9
+  55. acetate_pH_4
+  56. acetate_pH_5
+  57. tris_pH_7
+  58. tris_pH_8
+  59. tris_pH_9
+  60. citrate_pH_3
+  61. citrate_pH_5
+  62. borate_pH_8
+  63. borate_pH_9
+  64. borate_pH_10
+  65. carbonate_pH_9
+  66. carbonate_pH_10
+  67. nacl_0.9%
+  68. nacl_0.1M
+  69. kcl_0.1M
+  70. pbs_ph_7
+  71. pbs_ph_8
+  72. water_methanol_50_50
+  73. water_acetonitrile_50_50
+  74. water_ethanol_50_50
+  75. water_ethanol_25_75
+  76. water_ethanol_75_25
+  77. ethanol_methanol_50_50
+  78. water_isopropanol_50_50
+  79. water_acetone_50_50
+  80. water_dmf_50_50
+  81. water_dmso_50_50
+  82. water_thf_50_50
+  83. methanol_acetonitrile_50_50
+  84. ethanol_acetonitrile_50_50
+  85. water_ethanol_acidic
+  86. water_ethanol_basic
+  87. ethanol_acidic
+  88. ethanol_basic
+  89. 95_percent_ethanol
+  90. glycerol
+  91. ethylene_glycol
+  92. propylene_glycol
+  93. propylene_carbonate
+  94. gamma_butyrolactone
+  95. 2_methoxyethanol
+  96. 2_ethoxyethanol
+  97. diethylene_glycol
+  98. triethylene_glycol
+  99. peg_200
+  100. peg_400
+Enter solvent code: 02
+✅ Solvent: Ethanol (pH not defined; model fallback=7.0)
+pH (default 7.0): 7.0
+Temperature K (default 298.15): 300.0
+Concentration M (default 0.01): 0.02
+
+📤 Upload SDF file:
+Cinnamaldehyde.sdf
+Cinnamaldehyde.sdf(n/a) - 3233 bytes, last modified: 12/16/2026 - 100% done
+Saving Cinnamaldehyde.sdf to Cinnamaldehyde.sdf
+
+🔬 Run TD‑DFT for each molecule? (y/n, slow!): n
+🔄 Use iterative refinement? Enter number of iterations (0 to skip, default 1): 2
+
+🧪 Processing 1 molecules...
+AD for 637511: similarity=0.684, iso=0.136, status=High
+   ℹ️ No reaction candidate (score=0.47).
+   🧠 Chemistry Memory: +10 nm (familiarity=0.68)
+   📊 NGBoost calibrated: 298 nm (raw=298, std=85.6)
+   🧠 DR‑CNN prediction: 255 nm (conf=0.80)
+   🧠 e3nn prediction: 276 nm (conf=0.72)
+   🧮 Hückel prediction: 280 nm (conf=0.72)
+   🤖 Sub‑models: NN=330 nm | Ens=261 nm | DR‑CNN=255 nm | e3nn=276 nm | NGB=298 nm
+   🔧 Meta residual correction: +1.2 nm
+   🧩 Meta‑Combiner: 319.8 nm | analogue: 276.0 nm (sim=0.579)
+   ⭐ Analogue prior blend: 0.5 analogue / 0.6 meta (conf=55.8%)
+   📐 Empirical correction: -8.5 nm
+  Iteration 1: λmax = 295.5 nm
+   ℹ️ No reaction candidate (score=0.47).
+   🧠 Chemistry Memory: +10 nm (familiarity=0.68)
+   📊 NGBoost calibrated: 298 nm (raw=298, std=85.6)
+   🧠 DR‑CNN prediction: 255 nm (conf=0.80)
+   🧠 e3nn prediction: 276 nm (conf=0.72)
+   🧮 Hückel prediction: 280 nm (conf=0.72)
+   🤖 Sub‑models: NN=330 nm | Ens=261 nm | DR‑CNN=255 nm | e3nn=276 nm | NGB=298 nm
+   🔧 Meta residual correction: +1.2 nm
+   🧩 Meta‑Combiner: 319.8 nm | analogue: 276.0 nm (sim=0.579)
+   ⭐ Analogue prior blend: 0.5 analogue / 0.6 meta (conf=55.8%)
+   📐 Empirical correction: -8.5 nm
+  Iteration 2: λmax = 294.5 nm
+   ℹ️ No reaction candidate (score=0.47).
+   🧠 Chemistry Memory: +10 nm (familiarity=0.68)
+   📊 NGBoost calibrated: 298 nm (raw=298, std=85.6)
+   🧠 DR‑CNN prediction: 255 nm (conf=0.80)
+   🧠 e3nn prediction: 276 nm (conf=0.72)
+   🧮 Hückel prediction: 280 nm (conf=0.72)
+   🤖 Sub‑models: NN=330 nm | Ens=261 nm | DR‑CNN=255 nm | e3nn=276 nm | NGB=298 nm
+   🔧 Meta residual correction: +1.2 nm
+   🧩 Meta‑Combiner: 319.8 nm | analogue: 276.0 nm (sim=0.579)
+   ⭐ Analogue prior blend: 0.5 analogue / 0.6 meta (conf=55.8%)
+   📐 Empirical correction: -8.5 nm
+1. 637511: λmax = 295.00 nm (confidence: 55.0%)
+  Chromophore Family: indole-like (novelty: 0.26)
+
+============================================================
+SIMULATION RESULTS
+============================================================
+
+--- Top 5 Absorbance Peaks for Mixture ---
+Wavelength (nm)	Absorbance	Transmittance
+0	295.0	0.020018	0.954953
+1	373.0	0.000749	0.998276
+2	213.5	0.000526	0.998788
+3	536.5	0.000109	0.999749
+4	399.0	0.000103	0.999762
+
+========================================
+FEEDBACK COLLECTION
+========================================
+Collect feedback? (y/n): y
+
+--- 637511 (confidence: 55.0%) ---
+Predicted λmax = 295.0 nm
+  Chromophore features: Base: ethene (maximum epsilon), Inductive Effect: vinyl_aryl_pull, Conjugation (log): +4 atoms, 1 rings, shift=133.8 nm
+Chromophore Family: indole-like (novelty: 0.26)
+  Nearest analogue: 1551380 (λmax=300 nm, sim=0.684)
+Confidence: 55.0% (Moderate)
+
+Correct? (y/n): n
+Enter actual λmax: 291
+📂 Data role (train / validation / test) [train]: train
+🔬 ReactionLearner recorded: prob=0.05 key=None (34 total, 1/5)
+ℹ️ MetalCorrector: 2 metal feedback records (need ≥10 to fit ML mode).
+
+📝 FEEDBACK RECORDED
+   Predicted λmax       : 295.00 nm
+   Actual λmax received : 291.00 nm
+   Signed error         : -4.00 nm
+   Absolute error       : 4.00 nm
+   Data role            : train
+[Operational Metrics] MAE: 37.83 nm, RMSE: 59.75 nm, R²: 0.552, SEP: 61.31, RPD: 1.49, CCC: 0.759, ME: -16.38 nm (last 20 feedback records)
+✅ Kamlet–Taft model fitted.
+✅ Kamlet–Taft model fitted on training data.
+✅ Applicability Domain fitted on 724 molecules.
+✅ Applicability Domain fitted on training data.
+⚠️ 85 TEST molecule(s) are frozen. Retraining only on TRAIN data.
+✅ Primary NN retrained.
+✅ Solvent learner trained.
+✅ CatBoost trained.
+✅ NGBoost trained on 724 samples.
+✅ NGBoost trained successfully.
+✅ NGBoost saved
+✅ NGBoost artifact verified
+✅ Deep SVDD trained.
+🧪 Training Hückel predictor...
+✅ Hückel predictor trained on 724 samples.
+🧪 Training RadialMLPPredictor...
+✅ RadialMLP trained on 723 molecules with target scaling; best validation loss=0.2412.
+🔄 Generating OOF predictions...
+✅ RadialMLP trained on 578 molecules with target scaling; best validation loss=0.2505.
+✅ RadialMLP: generated all 145 OOF predictions.
+✅ RadialMLP trained on 578 molecules with target scaling; best validation loss=0.3791.
+✅ RadialMLP: generated all 145 OOF predictions.
+✅ RadialMLP trained on 578 molecules with target scaling; best validation loss=0.3019.
+✅ RadialMLP: generated all 145 OOF predictions.
+✅ RadialMLP trained on 578 molecules with target scaling; best validation loss=0.3532.
+✅ RadialMLP: generated all 145 OOF predictions.
+✅ RadialMLP trained on 580 molecules with target scaling; best validation loss=0.3121.
+❌ RadialMLP failed for 1 validation molecule(s). Missing predictions marked as NaN; no fake values inserted.
+✅ NN: 724/724 valid predictions | Mean=307.37 nm | SD=75.11 nm
+✅ Ensemble: 724/724 valid predictions | Mean=311.08 nm | SD=65.64 nm
+✅ DR-CNN: 724/724 valid predictions | Mean=312.75 nm | SD=83.62 nm
+⚠️ e3nn: 1 missing OOF prediction(s). Keeping them as NaN; no replacement values inserted.
+✅ e3nn: 723/724 valid predictions | Mean=299.35 nm | SD=36.22 nm
+✅ NGBoost: 724/724 valid predictions | Mean=310.84 nm | SD=68.02 nm
+✅ NN OOF provenance: genuine NN predictions in all 5 folds; no RF fallback was used.
+✅ Accuracy-first MetaCombiner trained.
+✅ Accuracy-first MetaCombiner trained.
+✅ Accuracy-first MetaCombiner trained.
+✅ Accuracy-first MetaCombiner trained.
+✅ Accuracy-first MetaCombiner trained.
+📊 META 5-FOLD VALIDATION: MAE=34.47 nm | RMSE=53.93 nm
+✅ Accuracy-first MetaCombiner trained.
+✅ MetaCombiner trained on OOF (5 features).
+✅ Residual corrector trained.
+✅ ResidualCorrector trained on OOF META residuals (actual − meta).
+✅ DR‑CNN trained successfully.
+✅ Conformational corrector trained.
+✅ Conformational corrector trained on 631 shapes.
+
+🔄 Updating manifest to match current data roles...
+✅ Manifest updated in memory.
+
+--- LOCKED TEST BENCHMARK ---
+Number of samples (n):              103
+Mean Absolute Error (MAE):          48.59 nm
+Root Mean Squared Error (RMSE):     71.22 nm
+Coefficient of Determination (R²):   0.553
+Standard Error of Prediction (SEP): 71.57 nm
+Ratio of Performance to Deviation (RPD): 1.50
+Concordance Correlation Coefficient (CCC): 0.732
+Mean Error (ME / bias):             22.62 nm
+Normalized MAE Score:               0.879
+
+Average error (last 20): 38.1 nm
+Full metrics (last 20):
+  n: 20
+  Mean Absolute Error (MAE): 37.825
+  Root Mean Squared Error (RMSE): 59.755
+  Coefficient of Determination (R²): 0.552
+  Standard Error of Prediction (SEP): 61.307
+  Ratio of Performance to Deviation (RPD): 1.494
+  Concordance Correlation Coefficient (CCC): 0.759
+  Mean Error (ME): -16.375
+  Normalized MAE Score: 0.905
+
+Run detailed evaluation by solvent, wavelength region, and chemical class? (y/n): y
+
+--- Evaluation by Solvent ---
+        Group  n  MAE (nm)  RMSE (nm)     R²
+     methanol 76     54.46      84.60  -0.32
+      ethanol 51     46.07      77.03   0.67
+         dmso  8     50.88      73.60  -0.31
+      acetone  3     29.67      38.21  -1.92
+       hexane  7     43.68      69.99   0.60
+   chloroform  7     26.86      47.46   0.82
+diethyl_ether  2     84.34     119.28  -0.84
+ acetonitrile  5     59.80      84.49 -12.49
+      toluene  2     71.39      93.65 -20.92
+  cyclohexane 13     20.12      25.62   0.25
+     pbs_ph_7  5     54.07      66.09   0.77
+        water  8     52.65     104.81   0.40
+
+
+--- Evaluation by Wavelength Region ---
+  Group   n  MAE (nm)  RMSE (nm)     R²
+200-300 119     33.13      58.54  -4.38
+500-600   7     63.00     111.29 -19.60
+300-400  29     63.88      82.86  -9.50
+600-700   8    171.75     195.52 -81.22
+400-500  28     67.45      91.05  -7.51
+
+
+--- Evaluation by Chemical Class (worst 15 by MAE) ---
+                                                Group  n  MAE (nm)  RMSE (nm)        R²
+                                        analogue_9170  3    416.50     416.50      0.00
+                                       analogue_11314  3    237.50     237.50      0.00
+                                 Base: methylene_blue  2    178.00     208.55  -2717.28
+                    Steric Penalty: bulky_diene_twist  3    166.46     166.55 -13867.71
+       Conjugation: +10 atoms (2.00 nm/atom, rings=3)  6    159.96     195.31     -1.09
+                               Conjugation: +26 atoms  4    144.84     149.68    -22.66
+                                        analogue_4139  3    142.11     180.34    -73.79
+                              no_chromophore_detected  2    132.00     186.68     -0.06
+Conjugation (log): +14 atoms, 3 rings, shift=231.6 nm  2    131.75     168.94     -3.57
+                               Conjugation: +16 atoms  2    131.50     131.52      0.00
+                 Inductive Effect: sulfonyl_aryl_pull  2    127.75     168.42      0.01
+                 Inductive Effect: formyl_methyl_pull  2    123.00     128.44    -52.87
+                                      analogue_253193  3    116.05     139.03  -9664.27
+                                 Base: nitro_aromatic  3    105.00     144.42     -3.27
+                               Conjugation: +20 atoms  2    104.50     108.06    -14.44
+
+--- Evaluation by Chemical Class (best 15 by MAE) ---
+                                               Group  n  MAE (nm)  RMSE (nm)    R²
+                              Conjugation: +23 atoms  2      9.27       9.39  0.00
+                                       Base: pyrrole  2      9.27       9.39  0.00
+                                   analogue_16338395  3      8.00       8.00  0.00
+ Conjugation (log): +1 atoms, 3 rings, shift=70.5 nm  2      7.50       7.91  0.00
+Conjugation (log): +9 atoms, 3 rings, shift=199.2 nm  2      5.25       7.42 -8.77
+                                    Base: benzofuran  2      5.25       7.42 -8.77
+                                      Base: psoralen  2      5.25       7.42 -8.77
+                                     analogue_322303  2      5.00       5.00  0.00
+                        Insulator: alkyl_chain_short  2      4.00       5.66  0.95
+                               Conjugation: +9 atoms  2      2.50       3.54  0.89
+                                      analogue_22917  3      0.00       0.00  0.00
+                                       analogue_4114 18      0.00       0.00  0.00
+                     Base: benzene (maximum epsilon)  2      0.00       0.00  1.00
+                       Base: furan (maximum epsilon)  2      0.00       0.00  1.00
+                                      analogue_12266  2      0.00       0.00  1.00
+Total chemical classes: 121
+✅ Detailed evaluation completed.
+
+Run ablation study? (y/n): y
+
+📊 Ablation data source:
+  1) Locked test set (current held-out molecules)
+  2) Last 20 feedback records (most recent corrections)
+  3) Random 10 from the last 20 feedback records
+Enter choice (1/2/3): 1
+
+--- Ablation Results ---
+Base NN: MAE=40.66, RMSE=59.25, R2=0.817
+NN + Solvent: MAE=40.59, RMSE=59.17, R2=0.817
+NN + Residual: MAE=42.03, RMSE=58.39, R2=0.822
+NN + Conform: MAE=43.91, RMSE=58.55, R2=0.821
+NN + Solvent + Residual: MAE=41.78, RMSE=58.64, R2=0.821
+Full (no KT): MAE=43.66, RMSE=57.02, R2=0.830
+Full + KT: MAE=44.03, RMSE=57.31, R2=0.829
+
+Save all learning data to Google Drive? (y/n): y
+
+💾 Saving to Google Drive...
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+✅ Model saved
+✅ Scaler, feedback, errors, metrics, metadata saved
+✅ Learned-artifact provenance manifest saved
+✅ Residual corrector saved
+✅ Solvent learner saved
+✅ Ensemble saved
+✅ Outlier detector saved
+✅ Hückel predictor saved
+✅ e3nn saved
+✅ Deep SVDD saved
+✅ Similarity Index saved
+✅ Chemistry Memory saved
+✅ NGBoost saved
+✅ NGBoost saved and verified.
+✅ MetaCombiner saved
+✅ Conformational corrector saved
+✅ DR‑CNN tokenizer saved
+✅ Chromophore SMARTS dictionary saved
+✅ Kamlet–Taft model saved
+✅ Applicability Domain model saved
+✅ Empirical corrector saved
+✅ MetalCorrector saved
+✅ ReactionLearner saved 
+✅ ReactionLearner saved (34 real samples)
+
+✅ Done!
