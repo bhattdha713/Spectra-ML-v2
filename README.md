@@ -53,7 +53,6 @@ The software is intended for computational investigation, method development, an
 
 The supplied run used ethanol, pH 7.0, temperature 300 K, concentration 0.01 M, TD-DFT disabled, and two refinement iterations. The log reports a final predicted λ max (maximum absorption wavelength) of approximately **295.0 nm**, with confidence `55.0%`. The Reference λmax is 291 nm. [Cinnamaldehyde in Pubchem, CID = 637511](https://pubchem.ncbi.nlm.nih.gov/compound/Cinnamaldehyde#section=UV-Spectra).
 
-This is an example of one run, not a general performance estimate. The low reported confidence should be retained when interpreting the output.
 
 ## Example 2 - Xylenol Blue in methanol 
 
@@ -61,7 +60,6 @@ This is an example of one run, not a general performance estimate. The low repor
 
 The supplied run used ethanol, pH 7.0, temperature 300 K, concentration 0.01 M, TD-DFT disabled, and two refinement iterations. The log reports a final predicted λ max (maximum absorption wavelength) of approximately **434.5 nm**, with confidence `60.5%`. The Reference λmax is 424 nm. [Sigma-Aldrich product page of Xylenol Blue (205486)](https://www.sigmaaldrich.com/IN/en/product/sial/205486?icid=sharepdp-clipboard-copy-productdetailpage).
 
-This is an example of one run, not a general performance estimate. The low reported confidence should be retained when interpreting the output.
 
 ## How to run the notebook
 
