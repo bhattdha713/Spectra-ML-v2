@@ -55,11 +55,11 @@ The supplied run used ethanol, pH 7.0, temperature 300 K, concentration 0.01 M, 
 
 This is an example of one run, not a general performance estimate. The low reported confidence should be retained when interpreting the output.
 
-## Example 2 - Sudan Brown RR in ethanol 
+## Example 2 - Xylenol Blue in methanol 
 
-<img width="1072" height="525" alt="Sudan Brown RR in DMF" src="https://github.com/user-attachments/assets/611bd84b-755c-4de1-9d22-ca4c8f3d694c" />
+<img width="1072" height="525" alt="Xylenol Blue in methanol plot" src="https://github.com/user-attachments/assets/73fb8dbb-65c7-4a33-acfe-40abb11ad029" />
 
-The supplied run used ethanol, pH 7.0, temperature 300 K, concentration 0.01 M, TD-DFT disabled, and two refinement iterations. The log reports a final predicted λ max (maximum absorption wavelength) of approximately **478.5 nm**, with confidence `0.02`. The Reference λmax is 452 nm. [Santa Cruz Biotechnology COA](https://www.scbio.cn/p/fat-brown-rr-6416-57-5).
+The supplied run used ethanol, pH 7.0, temperature 300 K, concentration 0.01 M, TD-DFT disabled, and two refinement iterations. The log reports a final predicted λ max (maximum absorption wavelength) of approximately **434.5 nm**, with confidence `60.5%`. The Reference λmax is 424 nm. [Sigma-Aldrich product page of Xylenol Blue (205486)](https://www.sigmaaldrich.com/IN/en/product/sial/205486?icid=sharepdp-clipboard-copy-productdetailpage).
 
 This is an example of one run, not a general performance estimate. The low reported confidence should be retained when interpreting the output.
 
