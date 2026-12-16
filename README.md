@@ -262,18 +262,34 @@ Optional subgroup analyses report metrics by solvent, wavelength region, and che
 
 ### Current repository artifact snapshot
 
-The repository's `metadata.json` and `artifact_manifest.json` record the following saved-data snapshot (metadata last saved on **29 October 2026**):
+The repository's `metadata.json` and `artifact_manifest.json` record the following saved-data snapshot (metadata last saved on **16 December 2026**):
 
 | Item | Recorded value |
 |---|---:|
-| Feedback records | 778 |
-| Training records in manifest | 608 |
-| Validation records in manifest | 81 |
-| Test records in manifest | 89 |
+| Feedback records | 918 |
+| Training records in manifest | 726 |
+| Validation records in manifest | 89 |
+| Test records in manifest | 103 |
 | Configured feature dimension | 1,024 |
 | Model version in artifacts | 2.0 |
 | Feature version in artifacts | 1.0.0 |
-| Conformational-corrector training samples in metadata | 643 |
+| Conformational-corrector training samples in metadata | 783 |
+
+### Current test and operational metrics
+
+From the **16 December 2026** run (`n = 103` locked test molecules; `n = 20` most recent feedback records for operational metrics):
+
+| Metric | Locked test (`n = 103`) | Operational metrics — last 20 (`n = 20`) |
+|---|---:|---:|
+| Number of samples (`n`) | 103 | 20 |
+| Mean Absolute Error (MAE, nm) | 29.03 | 38.400 |
+| Root Mean Squared Error (RMSE, nm) | 46.18 | 59.810 |
+| Coefficient of Determination (R²) | 0.862 | 0.477 |
+| Standard Error of Prediction (SEP, nm) | 70.52 | 61.364 |
+| Ratio of Performance to Deviation (RPD) | 1.52 | 1.383 |
+| Concordance Correlation Coefficient (CCC) | 0.780 | 0.733 |
+| Mean Error (ME / bias, nm) | 11.53 | -15.800 |
+| Normalized MAE score | 0.872 | 0.904 |
 
 ## Feedback error history
 
