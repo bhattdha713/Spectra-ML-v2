@@ -271,13 +271,13 @@ The repository's `metadata.json` and `artifact_manifest.json` record the followi
 | Validation records in manifest | 81 |
 | Test records in manifest | 89 |
 | Configured feature dimension | 1,024 |
-| Model version in artifacts | 13.7.3 |
+| Model version in artifacts | 2.0 |
 | Feature version in artifacts | 1.0.0 |
 | Conformational-corrector training samples in metadata | 643 |
 
 ## Feedback error history
 
-<img width="1072" height="525" alt="learning_progress!!" src="https://github.com/user-attachments/assets/051923fc-c538-4347-838c-02101634454b" />
+<img width="1072" height="525" alt="error-feedback_plot" src="https://github.com/user-attachments/assets/8102a880-de2c-4dc7-bf1b-6a78d356bdac" />
 
 The supplied feedback plot shows absolute prediction errors across feedback iterations. Errors are highly variable, with occasional large excursions; the moving average also fluctuates. This plot is useful for monitoring learning history, but it is not, by itself, a controlled test-set learning curve.
 
