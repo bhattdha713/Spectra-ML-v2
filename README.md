@@ -47,11 +47,11 @@ The software is intended for computational investigation, method development, an
 
 ## Screenshots and example outputs
 
-### Example 1 — Nifuroxazide in ethanol
+### Example 1 — Cinnamaldehyde in ethanol
 
-<img width="1072" height="525" alt="Nifuroxazide in ethanol" src="https://github.com/user-attachments/assets/4339eda7-5217-4b76-b500-e874019033d0" />
+<img width="1072" height="525" alt="cinnamic aldehyde in ethanol plot" src="https://github.com/user-attachments/assets/dc0b188e-03c1-4044-95b1-4383bbdc53a2" />
 
-The supplied run used ethanol, pH 7.0, temperature 300 K, concentration 0.01 M, TD-DFT disabled, and two refinement iterations. The log reports a final predicted λ max (maximum absorption wavelength) of approximately **328.0 nm**, with confidence `0.19`. The Reference λmax is 367 nm. [British Pharmacopoeia (2025), Nifuroxazide](https://nhathuocngocanh.com/bp/nifuroxazide/).
+The supplied run used ethanol, pH 7.0, temperature 300 K, concentration 0.01 M, TD-DFT disabled, and two refinement iterations. The log reports a final predicted λ max (maximum absorption wavelength) of approximately **295.0 nm**, with confidence `55.0%`. The Reference λmax is 291 nm. [Cinnamaldehyde in Pubchem, CID = 637511](https://pubchem.ncbi.nlm.nih.gov/compound/Cinnamaldehyde#section=UV-Spectra).
 
 This is an example of one run, not a general performance estimate. The low reported confidence should be retained when interpreting the output.
 
