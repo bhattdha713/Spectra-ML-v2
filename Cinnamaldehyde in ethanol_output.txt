@@ -1,7 +1,34 @@
+Spectra ML — Runtime Management
+--------------------------------
+Available CPU cores: 2
+Configured CPU threads: 2
+RAM usage: 29.7%
+Available RAM: 8.90 GB
+RAM watchdog: ACTIVE
+Colab disk available space: 106.77 GB
+Automatic main-run cleanup: ENABLED
+Cleanup frequency: Every 1 main run(s)
+Disk cleanup: Manual and restricted to dedicated temporary directory
+Memory trim: Critical RAM pressure only
+Runtime management initialized successfully.
+
+───────────────────────────────────────────────────────
+  AUTOMATED MEMORY MANAGEMENT
+  ✅ Post-run cleanup is configured and ready.
+  ✅ Invoke spectra_main_run_complete() after each main workflow.
+───────────────────────────────────────────────────────
+
+✅ All libraries loaded.
+✅ Configuration loaded.
+✅ ChromophoreDetector + SolventDatabase loaded.
+✅ ReactionEngine + Thermodynamics + ML + Adaptive Learner loaded.
+✅ All core classes loaded
+✅ EmpiricalRuleCorrector loaded (Woodward‑Fieser, Fieser‑Kuhn, Scott).
+✅ Helper functions loaded.
 ✅ Global random seed set to 42
 ============================================================
 SPECTRA ML v2.0 UV‑Vis Prediction tool
-AI results can be used for research / educational purposes only. Not for medical or regulatory use.
+Predicted results can be used for research / educational purposes only. Not for medical or regulatory use.
 Results may be inaccurate for molecules outside the training domain. Use with caution.
 Use the tool ethically and responsibly. Do not use for illegal or harmful purposes. Do not attempt to reverse-engineer or misuse the code.
 ============================================================
